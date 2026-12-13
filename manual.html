@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ゲーム説明書｜戦国万人敵－桶狭間の戦い</title>
+<meta name="description" content="毛利新介・本多忠勝を操り、ただ一騎で今川の大軍に立ち向かえ。砦を築き、カードで武技を鍛え、三十波を生き延びて、豪雨の桶狭間で今川義元の首を狙う。ドット絵戦国アクションサバイバル。">
+<meta name="theme-color" content="#0d0a08">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="戦国万人敵－桶狭間の戦い">
+<meta property="og:title" content="ゲーム説明書｜戦国万人敵－桶狭間の戦い">
+<meta property="og:description" content="毛利新介・本多忠勝を操り、ただ一騎で今川の大軍に立ち向かえ。砦を築き、カードで武技を鍛え、三十波を生き延びて、豪雨の桶狭間で今川義元の首を狙う。ドット絵戦国アクションサバイバル。">
+<meta property="og:image" content="https://hanmosanguo.github.io/sengoku/assets/img/og.jpg">
+<meta property="og:url" content="https://hanmosanguo.github.io/sengoku/manual.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/klee-one-semibold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>(function(){var L=['ja','zh-Hant'],l=null;try{var q=new URLSearchParams(location.search).get('lang');if(L.indexOf(q)>=0)l=q;}catch(e){}if(!l){try{var s=localStorage.getItem('sm_lang');if(L.indexOf(s)>=0)l=s;}catch(e){}}if(!l){var n=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();l=/^zh/.test(n)?'zh-Hant':'ja';}document.documentElement.lang=l;})();</script>
+<meta name="hm-page" content="manual">
+</head>
+<body>
+<a class="vh" href="#main">Skip</a>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span data-i18n="game.name"><span data-lang="ja" lang="ja">戦国万人敵</span><span data-lang="zh-Hant" lang="zh-Hant">戰國萬人敵</span></span><small data-i18n="game.chapter"><span data-lang="ja" lang="ja">桶狭間の戦い</span><span data-lang="zh-Hant" lang="zh-Hant">桶狹間之戰</span></small></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-i18n-attr="aria-label:nav.menu">☰</button>
+    <nav class="nav" id="nav">
+      <a href="index.html#features" data-i18n="nav.features"><span data-lang="ja" lang="ja">特徴</span><span data-lang="zh-Hant" lang="zh-Hant">特色</span></a>
+      <a href="index.html#heroes" data-i18n="nav.heroes">英雄</a>
+      <a href="index.html#units" data-i18n="nav.units">敵軍</a>
+      <a href="index.html#camps" data-i18n="nav.camps"><span data-lang="ja" lang="ja">砦と宝物</span><span data-lang="zh-Hant" lang="zh-Hant">砦與寶物</span></a>
+      <a href="index.html#gallery" data-i18n="nav.gallery"><span data-lang="ja" lang="ja">ギャラリー</span><span data-lang="zh-Hant" lang="zh-Hant">畫面</span></a>
+      <a href="index.html#community" data-i18n="nav.community"><span data-lang="ja" lang="ja">コミュニティ</span><span data-lang="zh-Hant" lang="zh-Hant">社群</span></a>
+      <a href="manual.html" data-i18n="nav.manual"><span data-lang="ja" lang="ja">説明書</span><span data-lang="zh-Hant" lang="zh-Hant">說明書</span></a>
+      <a href="support.html" data-i18n="nav.support"><span data-lang="ja" lang="ja">サポート</span><span data-lang="zh-Hant" lang="zh-Hant">支援</span></a>
+      <div class="langs" role="group" data-i18n-attr="aria-label:nav.lang">
+        <button type="button" data-setlang="ja" lang="ja">日本語</button><button type="button" data-setlang="zh-Hant" lang="zh-Hant">繁體中文</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="page-head"><div class="wrap"><div class="eyebrow" data-i18n="game.name"><span data-lang="ja" lang="ja">戦国万人敵</span><span data-lang="zh-Hant" lang="zh-Hant">戰國萬人敵</span></div><h1 data-i18n="manual.title"><span data-lang="ja" lang="ja">ゲーム説明書</span><span data-lang="zh-Hant" lang="zh-Hant">遊戲說明書</span></h1></div></div>
+<div class="wrap">
+<div class="doc with-toc" data-lang="ja" lang="ja">
+<aside class="toc"><nav><details open><summary>目次</summary><ol><li class="l2"><a href="#ja-s1">壱、ゲーム紹介：孤軍、敵陣を破り一歩ずつ進む</a></li><li class="l3"><a href="#ja-s1-1">一、兵力は命、退く道なし</a></li><li class="l3"><a href="#ja-s1-2">二、立ち回りで金を奪え</a></li><li class="l3"><a href="#ja-s1-3">三、熱田神宮に参拝し、態勢を立て直す</a></li><li class="l2"><a href="#ja-s2">弐、英雄と武技の紹介</a></li><li class="l3"><a href="#ja-s2-1">一、【義元を討ち取った男】毛利新介</a></li><li class="l3"><a href="#ja-s2-2">二、【蜻蛉切の主】本多忠勝</a></li><li class="l2"><a href="#ja-s3">参、陣の紹介：布陣、伝令、そして地形</a></li><li class="l3"><a href="#ja-s3-1">一、三つの砦、それぞれの務め</a></li><li class="l3"><a href="#ja-s3-2">二、布陣と撤収：兵力の配分</a></li><li class="l3"><a href="#ja-s3-3">三、伝令と三軍連撃</a></li><li class="l3"><a href="#ja-s3-4">四、地形の加護：地に応じて動け</a></li><li class="l2"><a href="#ja-s4">肆、天下の名品：宝物・名刀名槍・名馬・兵書</a></li><li class="l3"><a href="#ja-s4-1">一、計略（効果宝物――「知力」と「武力」で効き目が変わる）</a></li><li class="l3"><a href="#ja-s4-2">二、身辺の刀槍（宙に浮いて主を守る・一定時間）</a></li><li class="l3"><a href="#ja-s4-3">三、神兵（その周回のあいだ永続する加護）</a></li><li class="l3"><a href="#ja-s4-4">四、名馬（馬で駆け、騎兵を集める）</a></li><li class="l3"><a href="#ja-s4-5">五、兵書（知略をひらく）</a></li><li class="l2"><a href="#ja-s5">伍、今川の諸将と三つの難易度</a></li><li class="l3"><a href="#ja-s5-1">一、大将の決まりごと</a></li><li class="l3"><a href="#ja-s5-2">二、太原雪斎の亡霊</a></li><li class="l3"><a href="#ja-s5-3">三、今川義元</a></li><li class="l3"><a href="#ja-s5-4">四、その他の今川の大将</a></li><li class="l3"><a href="#ja-s5-5">五、三つの難易度</a></li><li class="l2"><a href="#ja-s6">陸、スマホ版の遊び方</a></li></ol></details></nav></aside>
+<article class="prose"><h1>『戦国万人敵－桶狭間の戦い』出陣の心得（ゲーム説明書）</h1>
+<blockquote><p><strong>「人間五十年、下天のうちをくらぶれば、夢幻の如くなり。」</strong></p><p>永禄三年、駿河・遠江・三河の太守、今川義元は大軍を率いて西へ進み、その矛先は尾張に向けられた。丸根砦、鷲津砦が相次いで危急を告げ、織田家は風前の灯であった。</p><p>その日、桶狭間に豪雨が降りしきる。二人の猛将が刀と槍を手に、配下の兵を率いて野から今川本陣へと斬り進む——狙うはただ一つ、義元の首！</p></blockquote>
+<hr>
+<h2 id="ja-s1">壱、ゲーム紹介：孤軍、敵陣を破り一歩ずつ進む</h2>
+<h3 id="ja-s1-1">一、兵力は命、退く道なし</h3>
+<p>『戦国万人敵－桶狭間の戦い』では、あなた（主公）は戦国の猛将を操り、配下の<strong>「兵力」</strong>を率いて今川の大軍に斬り込む。</p>
+<ul><li>
+<strong>兵力こそ根本</strong>：武将は一人の勇にあらず。配下の「兵力」があなたの命（体力）だ。兵力が尽きれば包囲され、敗れて捕らえられる。
+</li><li>
+<strong>東へ一路、段階ごとに敵を破る</strong>：軍勢は野から兵を挙げ、ひたすら東へ進む。後戻りはできないが、上下左右は自由に駆け回れる。
+</li><li>
+<strong>今川の大軍と五人の大将</strong>：落武者の骸兵、今川の雑兵、今川の刀足軽から、赤甲・銀甲・金甲の刀足軽・弓足軽・騎馬武者、さらに盾足軽、鎖鎌足軽、重装武者、ひそかに呪を唱えて狙いを定める今川の呪術僧まで、波を重ねるごとに新たな強敵が現れる。数波ごとに今川の五大将——<strong>松井宗信、岡部元信、朝比奈泰朝、太原雪斎の亡霊、今川義元</strong>が自ら陣を固める。大将を討ち取ってこそ敵を震え上がらせ、道が開ける！（義元を討ち取ってなお戦い足りなければ、果てしない<strong>「死闘モード」</strong>で隠しボス<strong>「義元の影武者」</strong>に挑める！）
+</li></ul>
+<h3 id="ja-s1-2">二、立ち回りで金を奪え</h3>
+<ul><li>
+<strong>自動で迎撃、立ち回りが命</strong>：武将は近くの敵を自動で斬り、覚えた武技もクールダウンが終わり次第、順番に自動で放つ。あなたは立ち回りに集中し、弓足軽の矢の円、呪術僧の縮む呪印、大将の必殺技を知らせる赤い円をかわそう。
+</li><li>
+<strong>操作</strong>：キーボードは <strong>WASD か矢印キー</strong>で移動、<strong>スペース</strong>で布陣、<strong>P</strong> で一時停止（ウィンドウを離れても自動で一時停止、任意のキーで再開）、<strong>Esc</strong> でタイトルへ。スマホは<strong>画面左半分がスティック</strong>、<strong>右半分をタップ</strong>するとスペースと同じ。Xbox／PS コントローラーにも対応：<strong>左スティック</strong>で移動、<strong>A</strong> で決定と布陣、<strong>B</strong> で戻る、<strong>Start</strong> で一時停止。初陣ではまず<strong>チュートリアル</strong>があり、メニューからいつでも見直せる。
+</li><li>
+<strong>一休みと再開</strong>：長い戦いも一気に終える必要はない。死闘でも同じだ——いつでも<strong>一時停止</strong>できる（スマホは画面の一時停止ボタン、キーボードは <strong>P</strong>、コントローラーは <strong>Start</strong>）。スマホでアプリを離れたり画面をロックしたりすると戦況は自動で保存され、タイトルで「ゲーム開始」を押せば続きから遊べる。
+</li><li>
+<strong>敵を斬って金を奪い、陣中でレベルアップ</strong>：倒した敵は銭や宝石を落とす。拾った金は軍資金の「金」であり、兵の「経験」でもある。経験が満ちるとレベルアップし、3枚（運が良ければ4枚）のカードから1つを選ぶ：新しい<strong>武技</strong>を覚える、<strong>陣（砦）</strong>を開く、または持っている武技や陣を強化する。
+</li><li>
+<strong>兵糧と宝箱</strong>：敵は肉まん、鶏もも肉、特大とんかつ、ロブスター、子豚の丸焼きなどの兵糧を落とすことがある。歩いて拾えば兵力が回復する（兵糧ごとに最大兵力の一定割合を回復し、ごちそうほど多く回復する）。金甲の精鋭や今川の大将を倒すと、金色に輝く<strong>「大宝箱」</strong>が落ち、開ければ武技や陣が一気に何段階も上がる！
+</li></ul>
+<h3 id="ja-s1-3">三、熱田神宮に参拝し、態勢を立て直す</h3>
+<p>今川の大将を一人討ち取り、武器を掲げて「討ち取った」と宣言するたび、前方に<strong>熱田神宮</strong>が現れる。境内に入ると戦場は止まり、落ち着いて支度ができる：</p>
+<ol><li>
+<strong>【拝殿のおみくじ】</strong>：拝殿の前で賽銭を納めると（大将を討ち取った後の参拝は無料）、軍配者があなたのためにおみくじを3本引く。「吉」が1本出るごとに神明の加護を1つ授かる（武技・陣の即時強化、5000 金、宝物のいずれか。1回の中で重複なし）。3本とも吉なら「吉が三連＝大吉」。「末吉」と「凶」は授かりものなし。福運が高いほど「吉」が出やすい。
+</li><li>
+<strong>【足軽募集】</strong>：左の陣幕で、戦場で奪った金を新しい兵力に換えて損耗を補い、陣を張るときに各陣へ回す兵力の割合もあらかじめ決めておける。
+</li><li>
+<strong>【宝物所と神宮の修繕】</strong>：右の店で神兵・名馬・兵書を買える。賽銭を奉納する（「お気持ちで」または「誠心誠意」）と、神宮が「粗末な小社」から「参拝漸く盛ん」「荘厳な社殿」、そして「金碧輝煌」へと修繕され、<strong>福運</strong>が積み上がり、以後の宝箱・宝物・金の落ち方が豊かになる！
+</li><li>
+<strong>【包囲突破】</strong>：戦場で兵力が尽き敵に囲まれても、<strong>「包囲突破」</strong>を選べば神宮へ退いて残兵を立て直し、再起を図れる！（敗戦後に入った神宮ではおみくじに賽銭が必要で、神宮の修繕もできない。）義元を討ち取って「死闘モード」に入るときには、<strong>最後の神宮</strong>で支度ができる。それ以降は神宮は二度と現れない——義元の影武者を倒しても現れず、敗れればそこで終わり、最初からやり直しだ。
+</li></ol>
+<p>支度を終えて鳥居をくぐれば、前方の山も川も林も岩も一変し、まっさらな戦場が待っている。</p>
+<hr>
+<h2 id="ja-s2">弐、英雄と武技の紹介</h2>
+<h3 id="ja-s2-1">一、【義元を討ち取った男】毛利新介</h3>
+<blockquote><p><strong>「織田家の馬廻。桶狭間の豪雨の中、今川本陣へまっしぐらに斬り込んだ。」</strong></p><p>豪快で熱血、太刀<strong>雨切丸</strong>を振るう。通常攻撃は扇形の横薙ぎで、目の前の敵を一度に何人も斬れる。敵の群れの中で暴れ回るのにうってつけだ。</p></blockquote>
+<h4 id="ja-s2-1-x41">毛利新介・武技</h4>
+<ul><li>
+<strong>【紅蓮落とし】</strong>
+<br>新介が刀を天に掲げると烈火が降り注ぎ、周囲は燃え盛る火の海となり、新介の歩みに合わせて広がっていく。火の中の敵は焼かれ続け、火の外側の敵は恐れをなして外へ逃げ出す！レベルが上がるほど火の海は広く、長く燃える。
+</li><li>
+<strong>【車斬り】</strong>
+<br>太刀を横に構え、刀ごと旋風のように回転する。回転中も自由に動ける。刀の輪に入った敵は斬られて輪の外へ弾き飛ばされ、気絶することもある。レベルが上がるほど輪は大きく、長く回る。
+</li><li>
+<strong>【八方飛刃】</strong>
+<br>刀を前へ突き出すと、切っ先から青い刃の影がいくつも飛び出し、戦場の端までまっすぐ突き進む。通り道の敵は押し返され、足が鈍る。レベルが上がるほど刃の影は大きく、数も増える。
+</li><li>
+<strong>【地鳴りの一喝】</strong>
+<br>大地を踏みしめて一喝すると、足元から振動の波が幾重にも広がり、周りにも共鳴の輪がいくつも生まれる（レベルが上がるほど増える）。波と輪の中の敵は膝が震え、進むことも攻撃することもできず、その場で打たれるしかない。気絶することもある。
+</li><li>
+<strong>【桶狭間の怒濤】</strong>
+<br>豪雨が濁流に変わる：まず近くから遠くへ水の道が走り、水に浸かった敵は攻撃力が大きく落ち、動きも鈍る。続いて大波が戦場全体を横切る！波頭に当たった普通の敵はそのまま戦場の外へ押し流され、大将は重い一撃を受ける。波は戦場の火もすべて消し去る。レベルが上がるほど波は広く、本数も増える（最大4本）。
+</li></ul>
+<hr>
+<h3 id="ja-s2-2">二、【蜻蛉切の主】本多忠勝</h3>
+<blockquote><p><strong>「松平家の若き猛将。寡黙にして黒鎧、生涯戦場で傷を負わなかったという。」</strong></p><p>名槍<strong>蜻蛉切</strong>を手にし、新介より手が速く、足も軽い。通常攻撃は上・中・下の三段突きで、槍の影が扇のように重なる。英雄レベル5からは、突きのたびに穂先から細い針のような槍気が飛ぶ。さらに不思議なことに、忠勝のそばにはどこから来たとも知れぬ<strong>「謎の助太刀武者」</strong>がついているらしい……</p></blockquote>
+<h4 id="ja-s2-2-x61">本多忠勝・武技</h4>
+<ul><li>
+<strong>【槍風一掃】</strong>（生まれつきのパッシブ・カード不要、枠を使わない）
+<br>最初から持っている忠勝の本領で、一定時間ごとに自動で放つ（知力が高いほど頻繁）。忠勝が身を翻して突くと、3本の槍が四方へ均等に放たれる。各槍が最初に貫いた敵はその場で絶命し、さらに戦場の端まで押し運ばれ、途中の敵をなぎ倒していく！
+</li><li>
+<strong>【返し槍】</strong>
+<br>忠勝は紅い闘気をまとって馬に跨り、戦場を自由に駆け回る（移動速度2倍）。その間は無敵で、槍を大きく振り回し、周りの敵を何度も打って押し返す。レベルが上がるほど長く、広くなる。
+</li><li>
+<strong>【蜻蛉、天を裂く】</strong>
+<br>ひと突きで穂先が燃える火の鳥となり、戦場の端まで突き抜ける。レベルが上がると最大5羽が扇形に飛ぶ。火の属性は重装の敵に特に効き、火の鳥が通った地面には火の跡が残り、後から来る敵を焼く。
+</li><li>
+<strong>【豪雨破陣】</strong>
+<br>謎の助太刀武者に仕える紫甲の衛兵が加勢に現れる（レベルが上がるほど人数が増える）。衛兵は傷つかない。大きな盥を抱えて一番近い敵の群れに水をぶちまけ、波で敵の列をよろめかせ、足を鈍らせる！ときどき、うっかり者の衛兵が黒ずんだ<strong>「汚れ水」</strong>をぶちまけることがあり、浴びた普通の敵はその場で倒れる（大将には効かない）。
+</li><li>
+<strong>【種子島乱れ撃ち】</strong>
+<br>大笑いした忠勝が真っ黒な連発火器を取り出し、歩きながら撃ちまくる。射程内で一番近い敵を自動で狙い、鉄の鎧も盾も、この弾の嵐は止められない！
+</li><li>
+<strong>【武者の再起】</strong>
+<br>戦いが危うくなったとき、忠勝の全身が神々しい光を放ち、なんと<strong>「謎の助太刀武者」</strong>そのものに変身する！変身中は無敵。天へ突き上げる拳で周りの敵を宙へ打ち上げ、同時に周囲の地面から水柱が次々と噴き上がり、水の輪に入った敵を空高く吹き飛ばして叩き落とし、通り道の火も消してしまう。
+</li></ul>
+<hr>
+<h2 id="ja-s3">参、陣の紹介：布陣、伝令、そして地形</h2>
+<p>戦場で陣の法を会得すれば、軍に<strong>砦を築く</strong>よう命じ、あなたと互いに支え合って戦わせることができる。</p>
+<h3 id="ja-s3-1">一、三つの砦、それぞれの務め</h3>
+<ol><li>
+<strong>【丸根砦】</strong>：鉄壁の刀兵の砦。門が開くと、精鋭の刀兵が次々と飛び出し、迫る敵を迎え撃つ。防御は随一、最前線で最も頼れる盾だ。
+</li><li>
+<strong>【鷲津砦】</strong>：疾風のような騎兵の砦。角笛が鳴ると騎兵隊が飛び出してまっすぐ突撃し、密集した敵を打ち破る。あなたが名馬に乗っているときは、砦の騎兵があなたのもとへ集まって突撃する！
+</li><li>
+<strong>【善照寺砦】</strong>：百発百中の弓兵の砦。射程内の敵に矢の雨を降らせ続ける。矢は敵を追い、必ず当たる！
+</li></ol>
+<h3 id="ja-s3-2">二、布陣と撤収：兵力の配分</h3>
+<ul><li>
+<strong>ボタン一つで布陣</strong>：布陣（スペース）を押すと、足元に<strong>「丸根砦 → 鷲津砦 → 善照寺砦」</strong>の順で砦が建つ（場に同時に最大3つ。足元が混んでいれば近くの空き地を探す。水たまり・拒馬・石積みの上には建てられない）。布陣のとき、神宮であらかじめ決めた割合に従って、あなたの兵力の一部が砦に入り、砦の兵力（耐久）となる。新たに湧いた敵の3分の1は砦に引きつけられ、あなたの負担を減らしてくれる。
+</li><li>
+<strong>撤収して合流</strong>：
+<ul><li>
+<strong>進軍で自動撤収</strong>：前へ進んで後方の砦が画面の外に出たとき、またはその区間の大将を討ち取ったとき、砦は自動で撤収し、<strong>砦に残っていた兵力はすべて無傷であなたのもとに戻る</strong>。
+</li><li>
+<strong>砦が落ちれば兵も失う</strong>：砦が敵に攻められて兵力がゼロになると砦は崩れ、守っていた兵はすべて失われ、戻ってこない。砦をどう守るかこそ、大将の器量だ！
+</li></ul>
+</li></ul>
+<h3 id="ja-s3-3">三、伝令と三軍連撃</h3>
+<p>力を溜め終えた砦は<strong>陣の奥義</strong>を放つ：</p>
+<ul><li>
+<strong>【伝令】</strong>：ある砦の奥義のクールダウンが終わると、その砦から光をまとった伝令の鳩が飛び立ち（丸根砦は青、鷲津砦は赤、善照寺砦は黄）、奥義の名を叫びながらあなたのもとへ飛んでくる！鳩を受け取ればその砦はすぐに奥義を放つ。取り逃しても、鳩は戦場の端で引き返して砦で一休みし、また飛んでくる：
+<ul><li>
+<strong>丸根砦の奥義【堅陣の進軍】</strong>：砦の四方から刀兵が大勢あふれ出し、鬨の声とともに外へ押し出して、砦に迫る敵を斬り伏せ、押し返す！
+</li><li>
+<strong>善照寺砦の奥義【矢の雨】</strong>：弓兵が一斉に火矢を放ち、あなたの周りに火の海の輪をつくる。踏み込んだ敵は焼かれ続ける（重装の敵には特に効く）！
+</li><li>
+<strong>鷲津砦の奥義【決死突撃】</strong>：血気にはやる騎兵が、砦のレベルに応じて横隊、楔形、さらには二重の楔形に並び、戦場の端まで突撃しては折り返す！ぶつかった敵は突撃の方向へ吹き飛ばされて倒れる。同時にあなたと各砦を奮い立たせ、全軍の攻撃速度と戦力が大きく上がる！
+</li></ul>
+</li><li>
+<strong>【三軍連撃】</strong>：三つの砦がすべて場にあり、三つの奥義が同時に放てる状態になると、鳩を待たずに三軍が心を合わせ、<strong>「三軍連撃」</strong>を自動で放つ——倍の刀兵が四方へ押し出し、さらに大きな火の海が降り注ぎ、二波の騎兵が縦横に駆け巡る！
+</li><li>
+<strong>【三砦・不動の鉄壁】</strong>：三つの砦が場にあり、あなたの武技がすべてクールダウン中で、しかも兵力が半分を切って危うくなったとき、三つの砦は自動で<strong>「三砦・不動の鉄壁」</strong>を発動する！すべての砦の攻撃力と攻撃速度が跳ね上がり、強いノックバックが加わり、刀兵も矢の雨もすべてあなたの周りの守りに回る！
+</li></ul>
+<h3 id="ja-s3-4">四、地形の加護：地に応じて動け</h3>
+<p>戦場には巨石、林、茂み、開けた平原がある。砦をどこに建てるかで、軍の力が直接変わる：</p>
+<ol><li>
+<strong>【巨石を背に】</strong>：巨石のそばに砦を建てると、岩の守りで<strong>防御力が上がる</strong>。ただし巨石にふさがれた側には攻撃できない。
+</li><li>
+<strong>【林辺の伏兵】</strong>：林や茂みのそばに砦を建てると：
+<ul><li>
+<strong>丸根砦</strong>は木々に守られて全体の威力が上がり、砦の近くに踏み込んだ敵に<strong>伏兵の奇襲</strong>をかけて大きな追加ダメージを与える！
+</li><li>
+一方、<strong>善照寺砦</strong>は枝葉で視界をさえぎられ、<strong>鷲津砦</strong>は草木に馬の足を取られるため、どちらも林のそばでは威力が下がる。
+</li></ul>
+</li><li>
+<strong>【開けた平原】</strong>：さえぎる物のない平地に砦を建てると：
+<ul><li>
+<strong>鷲津砦</strong>は思う存分駆けられ、騎兵突撃の威力が大きく上がる！
+</li><li>
+一方、<strong>丸根砦</strong>は守る地の利がなく、防御力が少し下がる。
+</li></ul>
+</li></ol>
+<hr>
+<h2 id="ja-s4">肆、天下の名品：宝物・名刀名槍・名馬・兵書</h2>
+<p>強敵を倒したり神宮に参拝したりすると、さまざまな宝物が手に入る。演出をともなう宝物（計略、身辺の刀槍、名馬に乗る）は、拾うとまずあなたの<strong>「宝物袋」</strong>に入り、順番に発動する。神兵と兵書は、その周回のあいだ永続する加護となる。</p>
+<p>宝物はめったに手に入らない：<strong>どの宝物も一周回に一度しか現れない</strong>（戦場の落とし物、宝箱、神宮の宝物所すべて同じ）。武将が自分の<strong>本命の武器</strong>（毛利新介なら雨切丸、本多忠勝なら蜻蛉切）に出会えば、人と武器が一つになり、<strong>威力も持続時間も1.5倍</strong>になる——ただし、そのぶん出会うのはさらに難しい。</p>
+<h3 id="ja-s4-1">一、計略（効果宝物――「知力」と「武力」で効き目が変わる）</h3>
+<ul><li>
+<strong>【一騎一掃】</strong>（<strong>武力</strong>と連動）：一喝とともに天を覆う巨大な刃を呼び出し、戦場をぐるりとなぎ払う！刃の通った跡では、大将以外の敵がすべて消し飛ぶ。武力が高いほど範囲が広い。
+</li><li>
+<strong>【不動の加護】</strong>（<strong>武力</strong>と連動）：全身を金色の結界が包み、しばらくのあいだ一切の攻撃を受けつけない。武力が高いほど長く続く。
+</li><li>
+<strong>【鎖の陣】</strong>（<strong>知力</strong>と連動）：場の砦の位置に合わせて巨大な杭を3本打ち込み（砦が3つなら3つの砦の外側に、2つなら2つの砦とあなた自身で三角形に）、杭と杭のあいだに光る鎖を張る！効果中、結界の中の敵は外へ押し出され、外の敵は中へ入れない（大将は防げない）。砦が2つ未満だと陣を張れない。
+</li><li>
+<strong>【敵中離間】</strong>（<strong>知力</strong>と連動）：あなたの周りの大勢の敵が正気を失い、あなたを放って、敵陣の<strong>精鋭や大将</strong>に襲いかかる！
+</li><li>
+<strong>【両雄相争う】</strong>（<strong>知力</strong>と連動）：範囲内の敵が互いを疑い、その場で同士討ちを始める！
+</li><li>
+<strong>【森影の縛陣】</strong>（<strong>知力</strong>と連動）：範囲内の敵が方向を見失い、その場でぐるぐる回るばかりで、あなたにも砦にも近づけなくなる！
+</li></ul>
+<h3 id="ja-s4-2">二、身辺の刀槍（宙に浮いて主を守る・一定時間）</h3>
+<p>拾うと武器が宙に浮いてあなたのそばで一緒に戦う。それぞれ持続時間があり、あなたのレベルが高いほど長く残る！</p>
+<ul><li>
+<strong>【雷切】</strong>：一振りの刀があなたの周りを高速で回り、<strong>敵の鎧を完全に無視</strong>して、赤甲・銀甲・金甲の精鋭を斬る！
+</li><li>
+<strong>【天守の剣】</strong>：二振りの剣があなたの左右に控える。ふだんは動かないが、敵が間合いに入ると自動で斬りつける！
+</li><li>
+<strong>【童子切安綱】</strong>：燃え盛る二振りの重い刀があなたの左右を守り、敵を感じると近くの敵を斬り伏せるだけでなく、<strong>三日月の斬撃</strong>を次々と飛ばす。大将相手にはさらに猛威をふるう！
+</li><li>
+<strong>【髭切・膝丸】</strong>：一対の名刀があなたの両側を<strong>「8の字」</strong>を描いて飛び交い、四方の敵を斬り刻む。
+</li><li>
+<strong>【七星の太刀】</strong>：そばに浮かび、前後左右の<strong>四方向</strong>へ光る飛び刃を放ち続け、途中の敵を貫く。
+</li><li>
+<strong>【義元左文字】</strong>：巨大な刃があなたの前に浮かび、何度も高く振り上げては加速して振り下ろし、前方の敵の群れを叩き伏せる！
+</li><li>
+<strong>【蜻蛉切】</strong>：本多忠勝の本命の名槍！巨大な槍があなたを守り、敵が間合いに入った瞬間に<strong>目にも止まらぬ連続突き</strong>を浴びせ、貫いて輪の外へはね飛ばす！
+</li><li>
+<strong>【雨切丸】</strong>：毛利新介の本命の太刀。新しい刃は現れず、あなたの全身に神々しい光が宿り、しばらく<strong>自分の攻撃力が倍増</strong>する！
+</li></ul>
+<h3 id="ja-s4-3">三、神兵（その周回のあいだ永続する加護）</h3>
+<p>手に入れたらその周回のあいだずっと効き、あなたのレベルが上がるほど強くなる：</p>
+<ul><li>
+<strong>【月輪の薙刀】</strong>：レベルが上がるたびに通常攻撃のダメージが上がり、3回目の攻撃ごとに<strong>満月の横薙ぎ</strong>がもう一撃加わる！
+</li><li>
+<strong>【軍配団扇】</strong>：レベルが上がるたびに<strong>知力</strong>が伸び、すべての武技のクールダウンもどんどん短くなる。
+</li><li>
+<strong>【連射からくり】</strong>：レベルが上がるたびに、すべての<strong>陣の攻撃速度と攻撃力</strong>が強くなる。
+</li><li>
+<strong>【大将の軍印】</strong>：レベルが上がるたびに、敵から得る<strong>金</strong>が増える。拾ったとき「この印のもと、全軍従え！」と叫ぶ。
+</li><li>
+<strong>【主護りの駿馬】</strong>：兵力が尽きたその瞬間、時が止まり、駿馬がいななきとともに金色の光を跳び越える——<strong>死を一度だけ防ぎ、兵力を半分回復し、短いあいだ無敵になる</strong>！
+</li></ul>
+<h3 id="ja-s4-4">四、名馬（馬で駆け、騎兵を集める）</h3>
+<p>名馬を拾うと<strong>馬に乗る</strong>（名馬の効果は騎乗中だけ。攻撃を受けて落馬すると徒歩に戻る）：</p>
+<ul><li>
+<strong>【騎乗の威――単騎の突進と騎兵の集結】</strong>：
+<ul><li>
+場に<strong>【鷲津砦】があるとき</strong>：鷲津砦の攻撃速度が跳ね上がり、しばらくごとに砦の騎兵が何騎か出発して、あなたのもとへ<strong>集結突撃</strong>し、通り道の敵を蹴散らす！
+</li><li>
+場に<strong>【鷲津砦】がないとき</strong>：単騎で駆け回る！騎乗中は移動速度と攻撃力が大きく上がり、馬でぶつかった敵は傷を負って弾き飛ばされる！
+</li></ul>
+</li><li>
+<strong>さまざまな名馬</strong>：
+<ul><li>
+<strong>【赤風】</strong>：短いあいだ猛スピードで駆ける。
+</li><li>
+<strong>【生食】</strong>：持久力があり、長いあいだ速く駆ける。
+</li><li>
+<strong>【磨墨】</strong>：爆発的な脚力で、一瞬で包囲を抜け出す！
+</li><li>
+<strong>【太夫黒】</strong>：通常攻撃の威力と移動速度が上がる。
+</li><li>
+<strong>【月白】</strong>：騎乗中、敵から受けるダメージを軽減する。
+</li><li>
+<strong>【輜重の木馬】</strong>：銭や宝石を自動で拾う範囲が大きく広がる。
+</li><li>
+<strong>【影疾】</strong>：<strong>攻撃と足運びが少し速く</strong>なる。ただし攻撃を受けた瞬間に落馬し、効果は消える。
+</li><li>
+<strong>【八騎の勢い】</strong>：拾うたびに足の速さと攻撃力が永続的に上がり、集めるほど強くなる！
+</li></ul>
+</li></ul>
+<h3 id="ja-s4-5">五、兵書（知略をひらく）</h3>
+<p>戦場で拾うか、神宮で買える。【破魔十八手】以外の兵書はすべて<strong>「知力」</strong>を永続的に上げる（知力が高いほど武技のクールダウンが短くなり、計略の範囲と時間が広く長くなり、陣の攻撃と防御も上がる！）。さらにそれぞれ独自の効果がある：</p>
+<ul><li>
+<strong>【武者心得】</strong>：<strong>自分の通常攻撃の威力</strong>が上がる。
+</li><li>
+<strong>【孫子の兵法】</strong>：<strong>陣の攻撃力</strong>が上がる。
+</li><li>
+<strong>【甲陽軍鑑】</strong>：<strong>陣の攻撃速度</strong>が上がる。
+</li><li>
+<strong>【風林火山の巻】</strong>：<strong>陣の防御</strong>が上がる。
+</li><li>
+<strong>【六韜】</strong>：<strong>自分の攻撃速度</strong>が上がる。
+</li><li>
+<strong>【三略】</strong>：<strong>自分と陣の攻撃力・攻撃速度</strong>がそろって上がる。
+</li><li>
+<strong>【破魔十八手】</strong>：万に一つの秘伝の武芸！通常攻撃の威力が大きく跳ね上がり、刀を振るい槍を突くたびに、<strong>八方向のうちランダムな一方向</strong>へ、だんだん大きくなる<strong>掌気</strong>を放ち、その方向の敵を遠くへ吹き飛ばす！
+</li></ul>
+<hr>
+<h2 id="ja-s5">伍、今川の諸将と三つの難易度</h2>
+<h3 id="ja-s5-1">一、大将の決まりごと</h3>
+<ul><li>
+<strong>護身の気</strong>：今川の大将は術で守られており、武技・陣・宝物で1秒あたりに削れる体力には上限がある。上限を超えた分は金色の光で<strong>「弾かれる」</strong>。あなた自身が振るう<strong>通常攻撃</strong>だけが、一太刀ずつ根元から削っていける（とどめもあなた自身の手で刺す必要がある）。
+</li><li>
+<strong>触れれば傷を負う</strong>：大将に正面からぶつかると一撃を食らう。欲張って近づきすぎないこと。
+</li><li>
+<strong>討ち取った後</strong>：大将が倒れて「討ち取った」と宣言されると、大宝箱があなたの近くに落ち、勝利の演出が終わってから開けられる。続いて熱田神宮が現れる。
+</li></ul>
+<h3 id="ja-s5-2">二、太原雪斎の亡霊</h3>
+<ul><li>
+<strong>【冥銭散華】</strong>：瓢箪を手にした亡霊が冥銭をまき散らす（当たると兵力が減る）。続いて戦場の今川の雑兵を瓢箪に吸い込み、四方へ散る<strong>怨霊の骸兵</strong>として吐き出す。触れると兵力が減る。
+</li><li>
+<strong>【狐火の幻】</strong>：瓢箪から舞姫と楽姫が一人ずつ現れ、あなたにまとわりつく。二人は傷つかない。まとわりつかれているあいだは足が遅くなり、武技のクールダウンも遅くなり、兵力も少しずつ減っていく。舞袖に打たれると攻撃力が大きく落ち、琵琶の音波に打たれるとほとんど動けなくなり、しかも武技のクールダウンがすべてやり直しになる。<strong>唯一の破り方：亡霊に追いつき、通常攻撃を何度も当てる</strong>（頭上に「破呪」の回数が出る）と、二人の美女はその場で消え去る。
+</li><li>
+亡霊は接近戦を嫌い、技を出すと距離をとって回り込む。しつこく追いかけよう。
+</li></ul>
+<h3 id="ja-s5-3">三、今川義元</h3>
+<ul><li>
+<strong>【護身の呪符】</strong>：義元の周りを内と外の二重の呪符が回り、あなたの通常攻撃の威力を大きく下げる。一太刀当てるごとに1枚はたき落とせるが、しばらくするとまた少しずつ戻る——<strong>畳みかけて斬り続け</strong>て、守りを破れ。
+</li><li>
+<strong>呪符の「定」</strong>：義元の本陣の呪符に当たると、その場に縛りつけられ、歩くことも通常攻撃もできず、すべての武技のクールダウンが最初からやり直しになる。
+</li><li>
+<strong>【駿河の天雷陣】</strong>：義元が呪を唱えると天地の色が変わる——竜巻が戦場を暴れ回り、地面には波紋のように落雷が広がり、三人の義元が同時に追尾する呪符を放つ。呪が終わりに近づくと黒雲が垂れこめ、雷鳴がとどろき、天雷が落ちる。直撃すれば即座に討ち死にだ！呪が終わりそうになったら、とにかく走って逃げろ。
+</li></ul>
+<h3 id="ja-s5-4">四、その他の今川の大将</h3>
+<ul><li>
+？？？
+</li></ul>
+<h3 id="ja-s5-5">五、三つの難易度</h3>
+<ul><li>
+<strong>簡単</strong>：敵が弱く、兵糧が多く落ち、敗れて再起したときの兵力が多く、敗戦後のおみくじ代も半額。初陣で武技を楽しみたい人向け。
+</li><li>
+<strong>普通</strong>：標準の戦い。
+</li><li>
+<strong>地獄</strong>：敵の攻撃と防御が大きく上がり、精鋭も増え、大将の技はより激しく、より頻繁になる。金・経験・宝物はやや多く落ちるが、兵糧は少なく、再起したときの兵力も少なく、敗戦後のおみくじ代は2倍、義元の影武者も早く現れる。さらに<strong>覚えられる英雄の武技は最大3つ</strong>まで、スキル枠の1つは必ず陣のために残る。
+</li></ul>
+<hr>
+<h2 id="ja-s6">陸、スマホ版の遊び方</h2>
+<p>スマホ版は無料で遊べ、一部の機能は広告か購入で解放される（価格は App Store とゲーム画面の表示に従う）：</p>
+<ul><li>
+<strong>大将登場前の広告</strong>：今川の大将が現れる前に広告が流れる。広告のあいだゲームは完全に止まり、見終わると大将が登場する。死闘モードとチュートリアルでは流れない。
+</li><li>
+<strong>敗れてからの再起</strong>：1回の周回で最初の2回の敗北までは、〔広告を見て再起〕できる（通常どおり包囲突破して熱田神宮へ戻る）。それ以降は敗れるたびに選択肢は二つ：〔有料で再起〕か、〔？カード〕をめくるか——「吉」が出れば無料で再起、「凶」が出ればその周回は終わりとなる。
+</li><li>
+<strong>難易度</strong>：無料版で選べるのは「普通」だけ。ほかの難易度は買い切りで解放される。
+</li><li>
+<strong>買い切り</strong>：買い切ると広告は永久になくなり、敗北時の「包囲突破」はこれまでどおり無料、三つの難易度もすべて選べる。はじめて買い切ったときは大宝箱が1つもらえる。
+</li></ul>
+<hr>
+<blockquote><p><strong>「人間五十年、夢幻の如くなり。」</strong></p><p>雨はやみかけ、今川本陣は目の前だ。刀を取り、馬に跨り、敵陣へ斬り込め——桶狭間に、あなただけの伝説を刻むのだ！</p></blockquote></article></div>
+<div class="doc with-toc" data-lang="zh-Hant" lang="zh-Hant">
+<aside class="toc"><nav><details open><summary>目錄</summary><ol><li class="l2"><a href="#zh-Hant-s1">壹、遊戲介紹：孤軍破陣，步步推進</a></li><li class="l3"><a href="#zh-Hant-s1-1">一、兵馬即性命，寸土不回頭</a></li><li class="l3"><a href="#zh-Hant-s1-2">二、運籌走位，奪金犒賞</a></li><li class="l3"><a href="#zh-Hant-s1-3">三、熱田神宮參拜，重整旗鼓</a></li><li class="l2"><a href="#zh-Hant-s2">貳、英雄與武技介紹</a></li><li class="l3"><a href="#zh-Hant-s2-1">一、【討取義元之人】毛利新介</a></li><li class="l3"><a href="#zh-Hant-s2-2">二、【蜻蛉切之主】本多忠勝</a></li><li class="l2"><a href="#zh-Hant-s3">參、營寨介紹：紮營、傳令與地形</a></li><li class="l3"><a href="#zh-Hant-s3-1">一、三座砦各司其職</a></li><li class="l3"><a href="#zh-Hant-s3-2">二、紮營與收營：兵馬調度</a></li><li class="l3"><a href="#zh-Hant-s3-3">三、傳令與三砦合擊</a></li><li class="l3"><a href="#zh-Hant-s3-4">四、地形加成：因地制宜</a></li><li class="l2"><a href="#zh-Hant-s4">肆、天下名品：寶物、名刀名槍、名馬與兵書</a></li><li class="l3"><a href="#zh-Hant-s4-1">一、計略（效果寶物——隨「智力」與「武力」發揮）</a></li><li class="l3"><a href="#zh-Hant-s4-2">二、隨身刀槍（懸浮護主，持續一段時間）</a></li><li class="l3"><a href="#zh-Hant-s4-3">三、神兵（本局永久加持）</a></li><li class="l3"><a href="#zh-Hant-s4-4">四、名馬（騎乘馳騁，騎兵集結）</a></li><li class="l3"><a href="#zh-Hant-s4-5">五、兵書（啟迪智謀）</a></li><li class="l2"><a href="#zh-Hant-s5">伍、今川諸將與三等難度</a></li><li class="l3"><a href="#zh-Hant-s5-1">一、大將通則</a></li><li class="l3"><a href="#zh-Hant-s5-2">二、太原雪斎亡靈</a></li><li class="l3"><a href="#zh-Hant-s5-3">三、今川義元</a></li><li class="l3"><a href="#zh-Hant-s5-4">四、其他今川大將</a></li><li class="l3"><a href="#zh-Hant-s5-5">五、三等難度</a></li><li class="l2"><a href="#zh-Hant-s6">陸、手機版的遊玩方式</a></li></ol></details></nav></aside>
+<article class="prose"><h1>《戰國萬人敵－桶狹間之戰》出陣心得（遊戲說明書）</h1>
+<blockquote><p><strong>「人間五十年，與天地長久相較，如夢又似幻。」</strong></p><p>永祿三年，駿河、遠江、三河之主今川義元親率大軍西上，兵鋒直指尾張。丸根砦、鷲津砦相繼告急，織田家危如累卵。</p><p>這一日，桶狹間驟雨傾盆。兩位猛將提起刀槍、領著麾下兵馬，自鄉野一路殺向今川本陣——目標只有一個：義元的首級！</p></blockquote>
+<hr>
+<h2 id="zh-Hant-s1">壹、遊戲介紹：孤軍破陣，步步推進</h2>
+<h3 id="zh-Hant-s1-1">一、兵馬即性命，寸土不回頭</h3>
+<p>在《戰國萬人敵－桶狹間之戰》中，主公將親自操控戰國猛將，率領麾下<strong>「兵馬」</strong>殺入今川大軍。</p>
+<ul><li>
+<strong>兵馬即根本</strong>：武將並非一人之勇，麾下「兵馬」便是主公的性命（血量）。一旦兵馬折損殆盡，便會陷入重圍、兵敗被俘。
+</li><li>
+<strong>一路向東，分段破敵</strong>：大軍自鄉野起兵，一路向東推進，過境不返，上下四野皆可馳騁周旋。
+</li><li>
+<strong>今川大軍與五員大將</strong>：戰場上從落武者骸兵、今川雜兵、今川刀足輕，到身披赤甲、銀甲、金甲的刀足輕、弓足輕與騎馬武者，乃至盾足輕、鎖鎌足輕、重甲武者，以及暗中唸咒鎖定主公的今川咒術僧，每一波攻勢都會湧現新的強敵。每隔數波，今川五員大將——<strong>松井宗信、岡部元信、朝比奈泰朝、太原雪斎亡靈、今川義元</strong>便會親自壓陣；唯有斬殺大將，方能震懾敵軍、開闢前路！（若討取義元後意猶未盡，更可踏入無盡的<strong>「死鬥模式」</strong>，迎戰隱藏強敵<strong>「義元影武者」</strong>！）
+</li></ul>
+<h3 id="zh-Hant-s1-2">二、運籌走位，奪金犒賞</h3>
+<ul><li>
+<strong>自動迎敵，走位為王</strong>：武將臨陣會自動揮刀刺槍斬殺近身之敵，習得的武技也會在冷卻完畢後依序自動施展。主公只需專注走位，閃避弓足輕拋射的箭圈、咒術僧收縮的咒印，以及大將必殺技的預警紅圈。
+</li><li>
+<strong>號令之法</strong>：鍵盤以 <strong>WASD 或方向鍵</strong>行軍、<strong>空白鍵</strong>紮營；<strong>P</strong> 暫停（切離視窗也會自動暫停，按任意鍵續戰）；<strong>Esc</strong> 回主畫面。手機則<strong>左手半邊為搖桿</strong>、<strong>右手半邊點一下</strong>即是空白鍵；也支援 Xbox／PS 手把：<strong>左搖桿</strong>行軍、<strong>A 鍵</strong>確認與紮營、<strong>B 鍵</strong>返回、<strong>Start</strong> 暫停。初次上陣會先進行<strong>新手教學</strong>，主選單可隨時重溫。
+</li><li>
+<strong>暫歇與續戰</strong>：戰局再長也不必一口氣打完，殺進死鬥也一樣——隨時可按<strong>暫停</strong>歇息（手機點畫面上的暫停鈕、鍵盤 <strong>P</strong>、手把 <strong>Start</strong>）；手機上切離 App 或鎖屏，戰況會自動存下，回來在主畫面按「開始遊戲」即可接續。
+</li><li>
+<strong>斬敵奪金，臨陣突破</strong>：斬殺敵兵會掉落錢幣與各色寶石。拾取錢財不僅充實軍資「金」，也是將士的「歷練（經驗）」。歷練圓滿時，大軍會在陣前領悟兵法（<strong>升級抽卡</strong>），從三張（有天運時四張）機緣中擇一：習得新<strong>武技</strong>、開設<strong>營寨（砦）</strong>，或精進已有的武技與營寨。
+</li><li>
+<strong>軍糧犒賞與天降寶箱</strong>：戰場上時有敵兵遺落的飯糰、雞腿、大豬排、龍蝦乃至烤乳豬等軍糧，主公親自走過拾取即可犒賞三軍、回復兵馬（每樣軍糧回復兵馬上限的固定比例，越是珍饈補得越多）；擊敗金甲菁英或今川大將時，更會掉落金光閃閃的<strong>「大寶箱」</strong>，開啟後可讓武技或營寨一口氣連升數階！
+</li></ul>
+<h3 id="zh-Hant-s1-3">三、熱田神宮參拜，重整旗鼓</h3>
+<p>每當主公斬殺一員今川大將、高舉兵器宣告「討取成功」後，前方必定浮現一座<strong>熱田神宮</strong>。踏入神宮，戰場暫且凍結，主公可在境內從容整備：</p>
+<ol><li>
+<strong>【神前御神籤】</strong>：於拜殿前奉上賽錢（斬將後參拜免費），由軍配者為主公連抽三支御神籤。每抽中一支「吉」便得一份神明賜福（直接升級武技／營寨、獲得 5000 金，或獲得一件寶物，同一次不重複）；三支皆吉即為「三連吉＝大吉」；抽到「末吉」或「凶」則沒有賞賜。福佑越高，抽中「吉」的機率越高。
+</li><li>
+<strong>【足輕徵募】</strong>：在左側營帳把戰場奪來的金化作新募兵馬，補充折損的兵力，並預先調配營寨出駐時的兵力比例。
+</li><li>
+<strong>【寶物所與修繕神宮】</strong>：在右側攤位選購神兵、名馬與兵書；也可奉納賽錢（「心意奉納」或「誠心誠意」），將神宮從「簡樸小社」一路修繕至「參拜漸盛」、「社殿莊嚴」乃至「金碧輝煌」，累積<strong>福佑</strong>，讓日後戰場掉落的寶箱、寶物與金錢更加豐厚！
+</li><li>
+<strong>【突圍脫困】</strong>：倘若主公在沙場兵馬盡墨、遭敵兵圍困，可選擇<strong>「突圍脫困」</strong>，退回神宮重整殘部、再圖後舉！（敗陣入神宮者抽御神籤須付賽錢，且不能修繕神宮。）討取義元、踏入「死鬥模式」之際，尚有<strong>最後一座神宮</strong>可入內整備；此後四野再無神宮——連斬殺義元影武者也不會有神宮，兵敗即是絕路，只能從頭再戰。
+</li></ol>
+<p>整備完畢、步出鳥居，前路山川林石皆已改換，又是一片嶄新戰場。</p>
+<hr>
+<h2 id="zh-Hant-s2">貳、英雄與武技介紹</h2>
+<h3 id="zh-Hant-s2-1">一、【討取義元之人】毛利新介</h3>
+<blockquote><p><strong>「織田家馬迴眾，桶狹間一戰，於驟雨中直取今川本陣。」</strong></p><p>新介性情豪爽、熱血敢衝，手提太刀<strong>雨切丸</strong>。普攻是一記扇形橫掃，一刀同時砍中身前數名敵兵，最適合在敵陣中大開大闔。</p></blockquote>
+<h4 id="zh-Hant-s2-1-x41">毛利新介・武技</h4>
+<ul><li>
+<strong>【紅蓮天墜】</strong>
+<br>新介將刀舉向天際，天降烈焰，在周身化作一片燎原火海，並隨著新介的步伐一路延燒。踏入火場的敵兵持續受到火焚；火場外圍的敵兵見狀，更會嚇得往外奔逃！等級越高，火場越大、燒得越久。
+</li><li>
+<strong>【車輪斬】</strong>
+<br>新介雙手橫握太刀，連人帶刀如旋風般疾轉，轉動中仍可自由移動。踏入刀圈的敵兵會被砍中並甩飛到圈外，有機會被震暈。等級越高，刀圈越大、轉得越久。
+</li><li>
+<strong>【八方飛刃】</strong>
+<br>新介揮刀向前猛刺，數道青色刃影自刀尖破空竄出，直奔戰場邊緣，所過之處敵兵被擊退、腳步遲緩。等級越高，刃影越大、數量越多。
+</li><li>
+<strong>【地鳴一喝】</strong>
+<br>新介沉腰重踏大地、大喝一聲，一圈圈振波自腳下向外擴散，周遭更迸發數座共鳴震圈（等級越高越多）。困在振波與震圈內的敵兵雙腿發軟、上下顫抖，既不能前進也不能出手，只能原地挨打，還有機會被震暈。
+</li><li>
+<strong>【桶狹怒濤】</strong>
+<br>驟雨化作洪流：戰場上先由近而遠奔流出水道，泡在水中的敵兵攻勢大減、行動遲緩；緊接著巨浪橫掃整個戰場！被浪頭撞上的一般敵兵直接被沖出戰場，大將則要硬吃一記重擊。浪過之處，戰場上的火焰也會被一併澆熄。等級越高，浪越寬、條數越多（最多 4 條）。
+</li></ul>
+<hr>
+<h3 id="zh-Hant-s2-2">二、【蜻蛉切之主】本多忠勝</h3>
+<blockquote><p><strong>「松平家少年猛將，寡言，一身黑甲，生涯戰場無傷。」</strong></p><p>忠勝手執名槍<strong>蜻蛉切</strong>，出手比新介更快、腳步也更輕。普攻是上中下三段連環快刺，槍影重疊如扇；英雄等級到 5 級起，每段突刺更會從槍尖射出細長的針狀槍氣。更奇的是，忠勝身邊似乎跟著一位不知從何而來的<strong>「神秘助陣武者」</strong>……</p></blockquote>
+<h4 id="zh-Hant-s2-2-x61">本多忠勝・武技</h4>
+<ul><li>
+<strong>【槍風掃野】</strong>（天生被動・不必抽卡、不佔欄位）
+<br>忠勝與生俱來的本領，開局就有，每隔一段時間自動施展一次（智力越高越頻繁）。忠勝旋身一刺，三支長槍向四周平均激射而出；每支槍刺中的第一名敵兵會被串在槍頭上當場斃命，屍身更被一路推撞到戰場盡頭，把沿途擋路的敵兵撞得東倒西歪！
+</li><li>
+<strong>【返槍斷陣】</strong>
+<br>忠勝周身燃起赤紅鬥氣，翻身上馬，在戰場上自由馳騁（移動速度加倍）。期間刀槍不入，長槍大弧度揮灑，周圍敵兵不斷被打中並擊退。等級越高，持續越久、範圍越大。
+</li><li>
+<strong>【蜻蛉破空】</strong>
+<br>忠勝一槍刺破長空，槍尖化作一隻烈焰火鳥直貫戰場盡頭；等級越高，一次可化出最多五隻火鳥呈扇形飛出。火屬性對重甲敵兵特別有效，火鳥飛過的地面還會留下一道道火痕，讓後面跟上的敵兵踏火受傷。
+</li><li>
+<strong>【驟雨破陣】</strong>
+<br>神秘助陣武者麾下的紫甲衛兵現身助陣（等級越高人數越多），刀槍不入。衛兵端起大盆朝最近的敵群猛潑——水浪將整排敵兵沖得立足不穩、步履維艱！偶爾有粗心的衛兵潑出一盆發黑的<strong>「髒水」</strong>，被沾到的一般敵兵當場斃命（大將不受此害）。
+</li><li>
+<strong>【種子島亂射】</strong>
+<br>忠勝大笑一聲，竟端出一挺黑黝黝的連發火器，邊走邊掃射，自動鎖定射程內最近的敵人，彈雨如暴風般傾瀉而出，任憑鐵甲銅盾也擋不住！
+</li><li>
+<strong>【武者再起】</strong>
+<br>戰局危急之際，忠勝全身綻放神光，竟當場化身為那位<strong>「神秘助陣武者」</strong>！化身期間無敵，一記沖天升拳把身邊敵兵震飛半空；四周地面同時接連噴出擎天水柱，把踏入水圈的敵兵轟上高空再重重摔落，並澆熄沿途火焰。
+</li></ul>
+<hr>
+<h2 id="zh-Hant-s3">參、營寨介紹：紮營、傳令與地形</h2>
+<p>主公若在陣前領悟營寨之法，便可號令三軍<strong>紮營立砦</strong>，與主公互為犄角、並肩作戰。</p>
+<h3 id="zh-Hant-s3-1">一、三座砦各司其職</h3>
+<ol><li>
+<strong>【丸根砦】</strong>：固若金湯的刀兵砦。營門大開時，精銳刀兵分批衝出迎擊逼近的敵軍。丸根砦防禦最為堅實，是陣前最可靠的屏障。
+</li><li>
+<strong>【鷲津砦】</strong>：迅猛無匹的騎兵砦。號角響起，數隊騎兵自砦中策馬衝出，直線衝殺敵陣，專破密集之敵；若主公正騎著名馬，砦中騎兵更會主動朝主公所在之處集結衝鋒！
+</li><li>
+<strong>【善照寺砦】</strong>：百步穿楊的弓兵砦。不斷朝射程內的敵軍拋射箭雨，箭矢追蹤敵蹤、落地必中！
+</li></ol>
+<h3 id="zh-Hant-s3-2">二、紮營與收營：兵馬調度</h3>
+<ul><li>
+<strong>一鍵紮營，分兵駐防</strong>：主公按下紮營（空白鍵），便會在腳下依<strong>「丸根砦 → 鷲津砦 → 善照寺砦」</strong>的順序建立營寨（場上最多同時三座；腳下太擠會自動找鄰近空地，水窪、拒馬與石堆上不能紮營）。紮營時，主公會照神宮中預先設定的比例，從自身兵馬撥出一部分進駐營中，化作營寨的兵力（耐久）。新湧出的敵兵也會有三分之一被營寨吸引，替主公分擔壓力。
+</li><li>
+<strong>拔營歸隊（收營）</strong>：
+<ul><li>
+<strong>行軍自動收營</strong>：主公向前推進，後方營寨一旦離開畫面，或主公斬殺該段大將時，營寨便會自動收回，<strong>營中尚存的兵馬全數毫髮無傷地歸隊</strong>。
+</li><li>
+<strong>破營損兵</strong>：若營寨被敵兵圍攻到兵力歸零，營寨就會崩毀，駐防的兵馬全數陣亡、無法收回。如何護衛營寨，正是統帥的智慧！
+</li></ul>
+</li></ul>
+<h3 id="zh-Hant-s3-3">三、傳令與三砦合擊</h3>
+<p>營寨蓄勢完畢，便會施展<strong>營寨絕技</strong>：</p>
+<ul><li>
+<strong>【傳令】</strong>：某座營寨的絕技冷卻完畢時，營中便會放出一隻身披霞光的傳令信鴿（丸根砦為藍光、鷲津砦為紅光、善照寺砦為黃光），一邊高喊絕技之名，一邊朝主公飛來！主公走位接到信鴿，該砦立刻發動絕技；若一時錯過，信鴿飛抵戰場邊緣後會折返砦中，稍作休整再出發：
+<ul><li>
+<strong>丸根砦絕技【步步為營】</strong>：砦中四面八方湧出大批刀兵，喊殺震天向外推進，把逼近營寨的敵兵盡數劈翻、強行逼退！
+</li><li>
+<strong>善照寺砦絕技【箭如雨下】</strong>：一排弓兵萬箭齊發，無數火箭從天而降，在主公周圍化作一圈熊熊火海，踏入的敵兵持續受火焚（對重甲敵兵更有效）！
+</li><li>
+<strong>鷲津砦絕技【視死如歸】</strong>：騎兵殺紅了眼，依營寨等級排成橫隊、楔形陣乃至雙楔形陣，一路衝殺到戰場邊緣再折返！被撞上的敵兵會順著衝殺方向倒飛斃命；同時激勵主公與各砦，全軍攻速與戰力大增！
+</li></ul>
+</li><li>
+<strong>【三軍聯擊】</strong>：當三座砦同時駐紮在場上，且三座砦的絕技都已蓄勢待發時，無須信鴿傳訊，三軍自動發動<strong>「三軍聯擊」</strong>——加倍的刀兵四面推進、更大的火海漫天落下、兩波騎兵縱橫來回！
+</li><li>
+<strong>【三砦・不動鐵壁】</strong>：當場上三座砦並立，主公的武技全都在冷卻中，且兵馬折損過半陷入危急時，三座砦會自動啟動<strong>「三砦・不動鐵壁」</strong>！所有營寨攻擊力與攻速暴增、附帶強力擊退，且所有刀兵與箭雨全數轉向，集中火力死守主公身邊！
+</li></ul>
+<h3 id="zh-Hant-s3-4">四、地形加成：因地制宜</h3>
+<p>戰場上有巨石、樹林、灌木與開闊平原，營寨紮在哪裡，直接影響三軍戰力：</p>
+<ol><li>
+<strong>【背靠巨石】</strong>：營寨紮在巨石旁，可借山石之險，<strong>防禦力提升</strong>；但被巨石擋住的那一側無法對敵出擊。
+</li><li>
+<strong>【林邊設伏】</strong>：營寨紮在樹林或灌木旁：
+<ul><li>
+<strong>丸根砦</strong>得林木掩護，整體威力提升，更能<strong>伏兵奇襲</strong>踏入營寨近處的敵兵，造成額外重創！
+</li><li>
+反之，<strong>善照寺砦</strong>在林邊視線受枝葉遮蔽，<strong>鷲津砦</strong>在林間受草木絆馬，兩者紮在林邊威力反而下降。
+</li></ul>
+</li><li>
+<strong>【空曠平原】</strong>：營寨紮在四野無遮的平地：
+<ul><li>
+<strong>鷲津砦</strong>縱馬馳騁毫無阻礙，騎兵衝殺威力大增！
+</li><li>
+反之，<strong>丸根砦</strong>無險可守，防禦力略微下降。
+</li></ul>
+</li></ol>
+<hr>
+<h2 id="zh-Hant-s4">肆、天下名品：寶物、名刀名槍、名馬與兵書</h2>
+<p>斬殺強敵或參拜神宮，都有機會獲得各式寶物。需要施展演出的寶物（計略、隨身刀槍、名馬上馬），拾取後會先收進主公的<strong>「寶物囊」</strong>，依序施展；神兵與兵書則化為本局永久的加持。</p>
+<p>寶物可遇不可求：<strong>每件寶物在一局中只會出現一次</strong>（戰場掉落、寶箱與神宮寶物所皆同）。若武將遇上自己的<strong>本命兵器</strong>（毛利新介得雨切丸、本多忠勝得蜻蛉切），人器合一，<strong>威力與持續時間皆為 1.5 倍</strong>，只是更難遇到。</p>
+<h3 id="zh-Hant-s4-1">一、計略（效果寶物——隨「智力」與「武力」發揮）</h3>
+<ul><li>
+<strong>【一騎掃陣】</strong>（與<strong>武力</strong>連動）：主公怒喝一聲，召出一柄遮天巨刃橫掃戰場一圈！刀光掠過之處，除了大將以外的敵兵盡數灰飛煙滅。武力越高，橫掃範圍越廣。
+</li><li>
+<strong>【不動護身】</strong>（與<strong>武力</strong>連動）：主公周身浮現金色護罩，一段時間內刀槍不入、萬法不侵；武力越高，護身時間越長。
+</li><li>
+<strong>【鎖陣】</strong>（與<strong>智力</strong>連動）：依場上營寨方位釘下三根巨樁（三座營寨時釘在三砦外側；兩座營寨時連同主公自身成三角），樁與樁之間拉起發光鐵鎖！持續期間，結界內的敵兵被推出去，外面的敵兵被擋在圈外（大將不受阻擋）。場上不足兩座營寨時無法結陣。
+</li><li>
+<strong>【敵中離間】</strong>（與<strong>智力</strong>連動）：主公周遭一大片敵兵頓時神智顛倒，拋下主公，轉頭去圍攻敵陣中的<strong>菁英或大將</strong>！
+</li><li>
+<strong>【兩雄相爭】</strong>（與<strong>智力</strong>連動）：範圍內的敵兵彼此猜忌、反目成仇，當場捉對廝殺！
+</li><li>
+<strong>【森影縛陣】</strong>（與<strong>智力</strong>連動）：範圍內的敵兵頓時迷失方向，只會在原地打轉，無法靠近主公與營寨半步！
+</li></ul>
+<h3 id="zh-Hant-s4-2">二、隨身刀槍（懸浮護主，持續一段時間）</h3>
+<p>拾得後化作靈兵懸浮在主公身旁一同作戰；每件都有持續時間，主公等級越高，留存越久！</p>
+<ul><li>
+<strong>【雷切】</strong>：一柄寶刀繞著主公高速旋轉，<strong>完全無視敵軍護甲</strong>，專斬赤甲、銀甲、金甲精兵！
+</li><li>
+<strong>【天守之劍】</strong>：兩柄長劍靜立主公左右；平時不動，一旦有敵兵踏入感知範圍，便自動疾揮斬擊！
+</li><li>
+<strong>【童子切安綱】</strong>：兩柄烈焰重刀護衛主公左右，感知到敵蹤時不僅重劈近敵，更會斬出一道道破空<strong>新月刀氣</strong>；對上大將時更顯威力！
+</li><li>
+<strong>【髭切・膝丸】</strong>：一對名刀浮在主公兩側，以<strong>「8 字形」</strong>軌跡交錯飛舞，絞殺四方來敵。
+</li><li>
+<strong>【七星太刀】</strong>：懸在身側，不斷朝前後左右<strong>四個方向</strong>射出寒光飛刃，貫穿沿途敵兵。
+</li><li>
+<strong>【義元左文字】</strong>：化作一柄巨刃懸在主公身前，反覆高舉再加速重劈，將前方大片敵軍劈得人仰馬翻！
+</li><li>
+<strong>【蜻蛉切】</strong>：本多忠勝的本命名槍！化作一桿巨槍護住周身，敵兵一踏入射程便<strong>極速連刺</strong>，把逼近的敵兵刺穿並挑飛到圈外！
+</li><li>
+<strong>【雨切丸】</strong>：毛利新介的本命太刀。不另生新刃，而是讓主公周身湧現神芒，一段時間內<strong>自身攻擊威力倍增</strong>！
+</li></ul>
+<h3 id="zh-Hant-s4-3">三、神兵（本局永久加持）</h3>
+<p>一旦獲得便在本局永久生效，威力隨主公等級水漲船高：</p>
+<ul><li>
+<strong>【月輪薙刀】</strong>：主公每升一級，普攻傷害再提高；而且每揮出第三擊，便會多出一記<strong>圓月橫掃</strong>！
+</li><li>
+<strong>【軍配扇】</strong>：主公每升一級，<strong>智力</strong>再增長，所有武技的冷卻時間也越來越短。
+</li><li>
+<strong>【連射機關】</strong>：主公每升一級，所有<strong>營寨的攻擊速度與攻擊威力</strong>再強化。
+</li><li>
+<strong>【大將軍印】</strong>：主公每升一級，斬敵所得的<strong>錢財</strong>再增加；得印之時，主公高呼「此印所至，全軍聽令！」
+</li><li>
+<strong>【護主駿馬】</strong>：當主公兵馬折損殆盡之際，天地一時凝滯，駿馬長嘶躍過金光——<strong>抵擋一次死劫，回復一半兵馬並短暫無敵</strong>，助主公死裡逃生！
+</li></ul>
+<h3 id="zh-Hant-s4-4">四、名馬（騎乘馳騁，騎兵集結）</h3>
+<p>主公拾得名馬即可<strong>翻身上馬</strong>（名馬加成在騎乘期間生效，受創落馬就回到步戰）：</p>
+<ul><li>
+<strong>【騎乘之威——單騎衝撞與騎兵集結】</strong>：
+<ul><li>
+場上<strong>駐有【鷲津砦】</strong>時：鷲津砦攻速暴增，而且每隔片刻，砦中數名騎兵便會出發，朝主公所在之處<strong>集結衝鋒</strong>，把沿途敵兵撞得粉碎！
+</li><li>
+場上<strong>沒有【鷲津砦】</strong>時：主公單騎縱橫！騎乘期間行軍速度與攻擊力大增，策馬撞上的敵兵都會受傷並被彈飛！
+</li></ul>
+</li><li>
+<strong>各色名馬</strong>：
+<ul><li>
+<strong>【赤風】</strong>：短時間內極速奔馳。
+</li><li>
+<strong>【生食】</strong>：耐力綿長，長時間高速馳騁。
+</li><li>
+<strong>【磨墨】</strong>：爆發力驚人，能在頃刻間化作疾風，助主公脫離重圍！
+</li><li>
+<strong>【太夫黑】</strong>：跨上太夫黑，主公普攻威力與行軍速度皆獲加持。
+</li><li>
+<strong>【月白】</strong>：騎乘期間減免敵軍造成的傷害。
+</li><li>
+<strong>【輜重木馬】</strong>：大幅擴大主公自動吸取錢幣與寶石的範圍。
+</li><li>
+<strong>【影疾】</strong>：主公<strong>出手與步法皆略為加快</strong>；但一旦受創便會落馬，加持隨之消失。
+</li><li>
+<strong>【八騎之勢】</strong>：每拾得一次，都永久強化主公的步法與刀鋒，越聚越強！
+</li></ul>
+</li></ul>
+<h3 id="zh-Hant-s4-5">五、兵書（啟迪智謀）</h3>
+<p>於戰場拾得或在神宮購得兵書。除了【破魔十八手】以外，每部兵書都會永久提升主公的<strong>「智力」</strong>（智力越高，武技冷卻越快、計略的範圍與時間越大越長，還能全面提升營寨的攻擊與防禦！），各部另有獨門加持：</p>
+<ul><li>
+<strong>【武者心得】</strong>：提升主公<strong>自身普攻威力</strong>。
+</li><li>
+<strong>【孫子兵法】</strong>：提升<strong>營寨的攻擊威力</strong>。
+</li><li>
+<strong>【甲陽軍鑑】</strong>：提升<strong>營寨的攻擊速度</strong>。
+</li><li>
+<strong>【風林火山之卷】</strong>：提升<strong>營寨的防禦</strong>。
+</li><li>
+<strong>【六韜】</strong>：提升主公<strong>自身出刀刺槍的速度</strong>。
+</li><li>
+<strong>【三略】</strong>：<strong>主公與營寨的攻擊、攻速一併提升</strong>。
+</li><li>
+<strong>【破魔十八手】</strong>：萬中無一的秘傳武學！普攻威力大幅暴漲，而且每次揮刀刺槍時，都會朝<strong>八方隨機一個方向</strong>噴出一道由小變大的<strong>掌氣</strong>，把該方向的敵兵震飛遠方！
+</li></ul>
+<hr>
+<h2 id="zh-Hant-s5">伍、今川諸將與三等難度</h2>
+<h3 id="zh-Hant-s5-1">一、大將通則</h3>
+<ul><li>
+<strong>護體罡氣</strong>：今川大將都有護體之術，武技、營寨與寶物每秒能削去的血量有限，超出的部分會被金光<strong>「護體彈開」</strong>；唯有主公親身揮刀刺槍的<strong>普攻</strong>，才能一刀一刀破其根本（最後一擊也必須由主公親手取下）。
+</li><li>
+<strong>近身即受創</strong>：與大將正面相撞，就要硬吃一擊，切莫貪近。
+</li><li>
+<strong>斬將之後</strong>：大將伏誅、宣告「討取成功」後，掉落的大寶箱會落在主公不遠處，等凱旋演出結束才能開啟；隨後熱田神宮現世。
+</li></ul>
+<h3 id="zh-Hant-s5-2">二、太原雪斎亡靈</h3>
+<ul><li>
+<strong>【冥錢散華】</strong>：雪斎亡靈手持葫蘆，漫天噴灑冥錢（被打中會折損兵馬）；隨即把戰場上的今川小兵盡數吸進葫蘆，再化作四散亂竄的<strong>怨靈骸兵</strong>噴射而出，碰到就要損兵。
+</li><li>
+<strong>【狐火幻身】</strong>：葫蘆中飄出一位舞姬、一位樂姬，纏繞主公左右，刀槍不入。被纏住時腳步變慢、武技冷卻變慢，兵馬還會一點一滴流失；被舞袖甩中則攻擊大減、被琵琶音波打中則寸步難行，而且武技冷卻全部重來。<strong>唯一破解之法：追上雪斎亡靈，用普攻連砍數刀</strong>（頭上會顯示「破咒」次數），兩位美人便當場煙消雲散。
+</li><li>
+雪斎亡靈不喜近戰，出招後總會退開周旋，主公須緊追不捨。
+</li></ul>
+<h3 id="zh-Hant-s5-3">三、今川義元</h3>
+<ul><li>
+<strong>【護身呪符】</strong>：義元周身環繞內外兩圈呪符，令主公普攻威力大打折扣；每砍中一刀便打落一張，片刻後又會慢慢長回——<strong>趁勢連砍</strong>，才能破其護身。
+</li><li>
+<strong>呪符「定」字</strong>：被義元的本陣呪符打中，就會被定在原地，不能行走、不能普攻，所有武技冷卻從頭來過。
+</li><li>
+<strong>【駿河天雷陣】</strong>：義元念咒作法，天地變色——龍捲風滿場亂竄、地上落雷如漣漪擴散，三個義元同時射出追蹤呪符；咒語將盡時，烏雲密佈、雷聲隆隆，天雷應聲劈下，被劈中即刻陣亡！聽見咒語將盡，就要拔腿快跑。
+</li></ul>
+<h3 id="zh-Hant-s5-4">四、其他今川大將</h3>
+<ul><li>
+？？？
+</li></ul>
+<h3 id="zh-Hant-s5-5">五、三等難度</h3>
+<ul><li>
+<strong>輕鬆</strong>：敵兵較弱，軍糧掉得多，陣亡復活時兵馬較多、御神籤費用減半，適合初上沙場、欣賞武技的主公。
+</li><li>
+<strong>認真</strong>：標準征途。
+</li><li>
+<strong>地獄</strong>：敵兵攻防大增、菁英更多、大將招式更兇更頻繁；錢財、歷練與寶物掉落略多，但軍糧較少、陣亡復活時兵馬較少、御神籤費用加倍，義元影武者也會更早現身；而且<strong>英雄武技最多只能習得三種</strong>，技能欄必留一格給營寨。
+</li></ul>
+<hr>
+<h2 id="zh-Hant-s6">陸、手機版的遊玩方式</h2>
+<p>手機版可免費遊玩，部分功能以廣告或購買解鎖（價格以 App Store 與遊戲畫面顯示為準）：</p>
+<ul><li>
+<strong>大將登場前的廣告</strong>：每位今川大將登場前會播放一段廣告，播放期間遊戲完全暫停，看完大將才會出場。死鬥模式與新手教學中不播。
+</li><li>
+<strong>陣亡後再起</strong>：每局前兩次陣亡，可以〔看廣告復活〕（照常突圍脫困、回到熱田神宮）。之後每次陣亡只剩兩個選擇：〔付費復活〕，或翻開〔問號卡牌〕——翻出「吉」免費復活，翻出「凶」則本局結束。
+</li><li>
+<strong>難度</strong>：免費版只能選「認真」難度，其他難度在買斷後解鎖。
+</li><li>
+<strong>買斷</strong>：買斷後永久沒有任何廣告，陣亡「突圍脫困」照常免費，三種難度全部開放；第一次買斷還會贈送一個大寶箱。
+</li></ul>
+<hr>
+<blockquote><p><strong>「人間五十年，如夢又似幻。」</strong></p><p>驟雨將歇，今川本陣就在眼前。請主公提刀上馬、入陣破敵，在桶狹間寫下屬於你的傳奇！</p></blockquote></article></div>
+</div>
+</main>
+<a class="totop" href="#top" data-i18n-attr="aria-label:manual.top">↑</a>
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <img class="flogo" src="assets/img/studio_logo.webp" width="120" height="120" alt="AzureHalo Studio" loading="lazy">
+        <div class="fbrand"><span data-i18n="game.name"><span data-lang="ja" lang="ja">戦国万人敵</span><span data-lang="zh-Hant" lang="zh-Hant">戰國萬人敵</span></span></div>
+        <div class="fstudio">© <span data-year>2026</span> <span data-studio>蒼曜遊戲工作室</span> AzureHalo Studio. <span data-i18n="footer.rights"><span data-lang="ja" lang="ja">All rights reserved.</span><span data-lang="zh-Hant" lang="zh-Hant">保留所有權利。</span></span></div>
+        <p style="margin:14px 0 0"><span data-i18n="footer.nothird"><span data-lang="ja" lang="ja">本サイトは Cookie やアクセス解析を使用していません。</span><span data-lang="zh-Hant" lang="zh-Hant">本網站不使用 Cookie 與任何追蹤分析。</span></span></p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.site"><span data-lang="ja" lang="ja">サイト</span><span data-lang="zh-Hant" lang="zh-Hant">網站</span></h4>
+        <ul>
+          <li><a href="manual.html" data-i18n="footer.manual"><span data-lang="ja" lang="ja">ゲーム説明書</span><span data-lang="zh-Hant" lang="zh-Hant">遊戲說明書</span></a></li>
+          <li><a href="support.html" data-i18n="footer.support"><span data-lang="ja" lang="ja">サポート・よくある質問</span><span data-lang="zh-Hant" lang="zh-Hant">支援與常見問題</span></a></li>
+          <li><a href="privacy.html" data-i18n="footer.privacy"><span data-lang="ja" lang="ja">プライバシーポリシー</span><span data-lang="zh-Hant" lang="zh-Hant">隱私權政策</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.contact"><span data-lang="ja" lang="ja">お問い合わせ</span><span data-lang="zh-Hant" lang="zh-Hant">聯絡</span></h4>
+        <ul>
+          <li><a href="https://discord.gg/j6zhhXjq9u" data-discord rel="noopener" target="_blank">Discord</a></li>
+          <li><a href="mailto:hanmosanguo@gmail.com" data-email>hanmosanguo@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbottom">
+      <div data-i18n="footer.disclaimer"><span data-lang="ja" lang="ja">本作は史実に着想を得たフィクションであり、実在の人物・団体とは関係ありません。</span><span data-lang="zh-Hant" lang="zh-Hant">本作為取材自歷史的虛構作品，與實際的人物、團體無關。</span></div>
+      <div data-i18n="footer.credits"><span data-lang="ja" lang="ja">クレジット：一部効果音 Powered by Stability AI・一部アニメーションに MiniMax H3 を使用・フォント 霞鶩文楷、Klee One（SIL Open Font License）</span><span data-lang="zh-Hant" lang="zh-Hant">致謝：部分音效 Powered by Stability AI・部分動畫使用 MiniMax H3・字型 霞鶩文楷、Klee One（SIL Open Font License）</span></div>
+    </div>
+  </div>
+</footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/site.js"></script>
+
+</body>
+</html>
