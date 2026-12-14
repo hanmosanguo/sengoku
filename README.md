@@ -31,6 +31,8 @@ python3 tools/build_pages.py     # 頁面（只用標準庫）
 
 - 改了文字要重跑 `build_pages.py`，再跑 `build_assets.py fonts`（字型只收網站用到的字，新字不重跑會變成系統字型）。
 - 字型原檔不在 repo：把 `LXGWWenKaiTC-Medium.ttf`、`KleeOne-SemiBold.ttf` 放到 `tools/font_src/`，或設環境變數 `NOBU_SITE_FONT_SRC`。
+- 繁中副標字型（2026-12-14 使用者同意）：首頁主視覺的「桶狹間之戰」用芫荽 Iansui（SIL OFL），因為霞鶩文楷的「狹」小字像日文「狭」。`assets/fonts/iansui-sub5.woff2` 只有這五個字，由 `build_assets.py subfont` 從遊戲網頁版 `第一關_桶狹間之戰/素材/標題/subfont_zh-Hant.woff2` 複製（授權 `OFL-Iansui.txt`）；樣式只套 `.title .t2 [lang="zh-Hant"]`，沒載到退回霞鶩文楷。頁首小字、內文的「狹」沒換。
+- 標題 logo（2026-12-14 定案 A 毛筆金箔）：首頁主視覺區的遊戲名是圖，`build_assets.py images` 產生 `assets/img/logo.<ja|zh-Hant>.webp`（2000 寬，取 `第一關_桶狹間之戰/美術候選/logo/_定案A/logo_<語言>_main.png`）與 `logo.<語言>_s.webp`（1000 寬，＝遊戲網頁版 `素材/標題/logo_<語言>.webp`）。只載目前語言那一張（`src/index.html` 的行內腳本＋`site.js applyLang`）；文字遊戲名仍在 `<h1>` 裡（給讀屏與搜尋引擎），圖載不到會退回文字。**只用主標圖**：副標圖（`*_sub`、`*_full`）的繁中「狹」被字型排成「狭」，不採用；副標「桶狹間之戰」照舊是文字。頁首小字、分頁標題、og 文字沒換；`og.jpg` 是純主視覺（沒有文字標題），沒有重出。
 - 遊戲截圖：放 `_shots/game/<ja|zh-Hant>/<horde|tadakatsu|yoshimoto|omikuji|shrine|cards>.png`（1600×900），再跑 `build_assets.py shots`。
 
 ## 本機預覽與截圖驗證

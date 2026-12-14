@@ -461,8 +461,8 @@
   "zh-Hant": "本作為取材自歷史的虛構作品，與實際的人物、團體無關。"
  },
  "footer.credits": {
-  "ja": "クレジット：一部効果音 Powered by Stability AI・一部アニメーションに MiniMax H3 を使用・フォント 霞鶩文楷、Klee One（SIL Open Font License）",
-  "zh-Hant": "致謝：部分音效 Powered by Stability AI・部分動畫使用 MiniMax H3・字型 霞鶩文楷、Klee One（SIL Open Font License）"
+  "ja": "クレジット：一部効果音 Powered by Stability AI・一部アニメーションに MiniMax H3 を使用・フォント 霞鶩文楷、Klee One、芫荽 Iansui（SIL Open Font License）",
+  "zh-Hant": "致謝：部分音效 Powered by Stability AI・部分動畫使用 MiniMax H3・字型 霞鶩文楷、Klee One、芫荽 Iansui（SIL Open Font License）"
  },
  "footer.nothird": {
   "ja": "本サイトは Cookie やアクセス解析を使用していません。",

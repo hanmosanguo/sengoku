@@ -42,6 +42,11 @@ const SITE = {
     if (I) document.querySelectorAll('[data-i18n-attr]').forEach(el => {
       el.getAttribute('data-i18n-attr').split(';').forEach(pair => { const [a, k] = pair.split(':'); if (a && k) el.setAttribute(a.trim(), t(k.trim(), lang)); });
     });
+    // 標題 logo：只載目前語言那一張（另一語的 <img> 沒有 src，換語言時才補上）；載不到時 <img onerror> 會加 .nologo 退回文字
+    document.querySelectorAll('img[data-logo]').forEach(im => {
+      if (im.getAttribute('data-lang') !== lang || im.getAttribute('src')) return;
+      im.setAttribute('srcset', im.getAttribute('data-srcset')); im.setAttribute('src', im.getAttribute('data-src'));
+    });
     // 語言按鈕
     document.querySelectorAll('[data-setlang]').forEach(b => b.setAttribute('aria-pressed', String(b.getAttribute('data-setlang') === lang)));
     // 工作室名稱

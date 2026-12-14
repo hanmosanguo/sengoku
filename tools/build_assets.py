@@ -112,6 +112,13 @@ def images():
   ka.resize((960, 540), Image.LANCZOS).save(d / 'key_art_s.webp', quality=80, method=6)
   og = ka.resize((1200, 675), Image.LANCZOS).crop((0, 22, 1200, 652))   # og:image 1200×630
   og.save(d / 'og.jpg', quality=85)
+  # 標題 logo（12/14 定案 A）：只用主標圖（副標圖的繁中「狹」被字型排成「狭」，不採用；副標照舊是網頁文字）。
+  # 大張 2000×464 取定案原檔（高解析螢幕用）、小張 1000×232 取遊戲網頁版用的同一張。
+  for l in LANGS:
+    big = CASE / '第一關_桶狹間之戰/美術候選/logo/_定案A' / f'logo_{l}_main.png'
+    small = SRC / '標題' / f'logo_{l}.webp'
+    Image.open(big).convert('RGBA').save(d / f'logo.{l}.webp', quality=88, alpha_quality=100, method=6)
+    (d / f'logo.{l}_s.webp').write_bytes(small.read_bytes())
   for who in ('shinsuke', 'tadakatsu'):
     p = Image.open(SRC / '頭像' / f'{who}.png').convert('RGBA')
     p.resize((176, 176), Image.LANCZOS).save(d / f'portrait_{who}.webp', quality=88, method=6)
@@ -192,6 +199,14 @@ def fonts():
   for lic in ('OFL-KleeOne.txt', 'OFL-LXGWWenKai.txt'):
     src = CASE / 'port/i18n/fonts' / lic
     if src.exists(): (d / lic).write_bytes(src.read_bytes())
+  subfont()
+
+def subfont():
+  """首頁主視覺繁中副標「桶狹間之戰」專用字型（2026-12-14，芫荽 Iansui，SIL OFL）：直接用遊戲網頁版那個只有五個字的子集檔，不另外切。"""
+  d = OUT / 'fonts'; d.mkdir(parents=True, exist_ok=True)
+  src = CASE / '第一關_桶狹間之戰/素材/標題'
+  for a, b in (('subfont_zh-Hant.woff2', 'iansui-sub5.woff2'), ('OFL-Iansui.txt', 'OFL-Iansui.txt')):
+    (d / b).write_bytes((src / a).read_bytes()); print(b, (d / b).stat().st_size)
 
 if __name__ == '__main__':
   steps = sys.argv[1:] or ['sprites', 'icons', 'images', 'shots', 'video', 'fonts']
